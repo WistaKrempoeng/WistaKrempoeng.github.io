@@ -1,0 +1,46 @@
+body {
+    font-family:"Oswald";
+
+}
+
+.navbar {
+    background-color: black;
+    overflow: hidden;
+    top: 0;
+    position: sticky;
+    border-radius: 5px;
+    display: flex;
+    justify-content: Center;
+    align-items:center;
+}
+.navbar a{
+    color: crimson;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    cursor: pointer;
+
+}
+.navbar a:hover {
+    background-color: wheat;
+    color: black;
+    text-decoration:underline;
+
+}
+
+table, th, td{
+    border : 1px solid black;
+    border-collapse: collapse;
+    padding: 10px;
+}
+
+.renungan{
+    background-color: goldenrod;
+    text-align: center;
+    font-style: italic;
+}
+.IstirahatPertama{
+    background-color: goldenrod;
+    font-style: italic;
+    text-align: center;
+}
